@@ -6,12 +6,14 @@ const cors = require('cors');
 dotenv.config();
 
 const authRoutes = require('./src/routes/authRoutes');
+const toolRoutes = require('./src/routes/toolRoutes');
 
 const app = express();
 
 // Middleware
 app.use(express.json()); // Allows us to accept JSON data in the body
 app.use(cors()); // Allows your frontend to talk to this backend
+app.use('/api/tools', toolRoutes);
 
 // Database Connection
 mongoose.connect(process.env.MONGO_URI)
