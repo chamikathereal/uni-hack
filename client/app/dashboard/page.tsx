@@ -95,6 +95,15 @@ export default function Dashboard() {
                             <p className="text-gray-400">Extract text from PDF lecture slides instantly.</p>
                         </div>
                     </Link>
+                    <Link href="/tools/video-downloader">
+                        <div className="bg-gray-800 p-6 rounded-xl border border-gray-700 hover:border-pink-500 transition cursor-pointer group">
+                            <div className="h-12 w-12 bg-pink-500/20 rounded-lg flex items-center justify-center mb-4 group-hover:bg-pink-500 transition">
+                                🎥
+                            </div>
+                            <h3 className="text-xl font-bold mb-2">Video Downloader</h3>
+                            <p className="text-gray-400">Download lecture videos from YouTube for offline viewing.</p>
+                        </div>
+                    </Link>
                 </div>
             </main>
         </div>
